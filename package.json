@@ -8,6 +8,9 @@
     "start": "next start",
     "lint": "next lint"
   },
+  "engines": {
+    "node": "26.x"
+  },
   "dependencies": {
     "@heroicons/react": "^2.1.5",
     "next": "14.2.15",
@@ -16,7 +19,7 @@
     "tailwind-merge": "^2.5.4"
   },
   "devDependencies": {
-    "@types/node": "^20",
+    "@types/node": "^26",
     "@types/react": "^18",
     "@types/react-dom": "^18",
     "eslint": "^8",
