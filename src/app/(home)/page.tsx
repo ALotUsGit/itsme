@@ -1,7 +1,6 @@
 import Image from "next/image";
 import { twMerge } from "tailwind-merge";
 
-import mainImg from "../../../public/images/main.png";
 import me from "../../../public/images/me.png";
 import WorkList from "@/components/WorkList";
 import works from "../../../public/works.json";
@@ -20,31 +19,10 @@ const skills = [
 export default function Home() {
   return (
     <main>
-      <section className="relative flex h-screen flex-col justify-end overflow-hidden bg-[#0F1721]/90 px-6 py-12 md:px-28 md:py-32">
-        <p className="text-gray-400 md:text-2xl/none">Front-End Developer</p>
-        <h1 className="mb-12 mt-2 text-3xl font-bold leading-none text-white md:mb-28 md:mt-4 md:text-6xl">
-          JEON A RYEON
-        </h1>
-        <ul className="flex flex-col gap-4 md:gap-9">
-          <li className="font-medium text-gray-400 md:text-2xl/none">
-            서비스 전반 UI/UX 설계 및 프론트엔드 개발 담당
-          </li>
-          <li className="font-medium text-gray-400 md:text-2xl/none">
-            레거시 프로젝트 이관
-          </li>
-          <li className="font-medium text-gray-400 md:text-2xl/none">
-            WebView 기반 차량 관리 서비스 개발
-          </li>
-          <li className="font-medium text-gray-400 md:text-2xl/none">
-            기획/백엔드/운영팀과의 커뮤니케이션을 통한 시스템 UI/UX 개선
-          </li>
-        </ul>
-        <Image
-          src={mainImg}
-          alt="메인 이미지"
-          className="absolute left-0 top-0 -z-10 h-full object-cover"
-        />
-      </section>
+      <h1 className="sticky top-0 flex justify-between gap-2 bg-white/20 px-6 py-2 text-gray-600 backdrop-blur-sm md:px-2">
+        <span>PORTFOLIO</span>
+        <span>arjeon.career@gmail.com</span>
+      </h1>
 
       <section className="mx-auto flex max-w-screen-xl flex-wrap gap-x-28 gap-y-4 px-6 py-10 md:px-4 md:py-20">
         <h2 className="w-full">
